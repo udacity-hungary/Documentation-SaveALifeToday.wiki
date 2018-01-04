@@ -1,0 +1,3 @@
+Welcome to the Dummy-Repository wiki!
+
+I'm going to create a couple of pages to experiment with the structure...
