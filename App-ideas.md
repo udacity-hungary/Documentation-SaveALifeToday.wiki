@@ -8,7 +8,7 @@ How to create a new app idea?
 
 * In the upper right corner, press the EDIT button. It will start to edit this page.
 * Copy-paste the last link markdown.
-* Increment the counter.
+* Increment the counters (both in the the title and the link, don't use spaces in the link, but you can add a custom title, as that is just a text).
 * Save the page.
 * Click on the newly created App idea link and edit the new page.
 * Please be gentle and don't overwrite the others' ideas :-)
