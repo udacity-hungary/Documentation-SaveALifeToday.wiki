@@ -4,7 +4,7 @@
 Az appba regisztrált önkéntes véradókat a felmerülő igény helyszíne alapján az app kiértesíti. A felmerülő igény kezeléséhez az Országos Vérellátó Szolgálattal működne együtt az alkalmazás.
 
 ### Megvalósítás
-* Activity 1: login page - a bejelentkező adatok mentése shared preferencies-be
+* Activity 1 - vagy swipeolható popup-ok?: bemutatjuk hogyan kell használni az appot (add meg az adataidat >> az app megnézi szükség van-e rád >> ha kapsz értesítőt, lehetőség szerint menj el vért adni) 
 * Activity 2 - vagy csak egy kötelező felugró ablak?: vércsoport adatok, testsúly, életkor és nem megadása
 * Activity 3: Google Maps, amely megmutatja, hogy a user x km-es körzetében lévő véradó helyeken van-e szükség az ő vércsoportjára - az adatok az OVSZ-től jönnének
 * Activity 4: settings - módosíthatja a korábban megadott adatait, beállíthatja, hogy kéri-e hogy jelezzen neki a szoftver, vagy éppen ne (mert pl. nyaral és nem elérhető)
