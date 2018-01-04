@@ -13,4 +13,6 @@ How to create a new app idea?
 * Click on the newly created App idea link and edit the new page.
 * Please be gentle and don't overwrite the others' ideas :-)
 
+Please consider our limited experience and time-frame while proposing ideas.
+
 [App idea 0](App-idea-0)
