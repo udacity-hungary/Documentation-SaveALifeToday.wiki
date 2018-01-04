@@ -1,0 +1,1 @@
+Tibi App ötlete. Na nem mintha lenne, ez csak egy próba oldal. De lehet, hogy lesz valami.
