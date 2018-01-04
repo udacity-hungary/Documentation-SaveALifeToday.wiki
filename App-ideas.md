@@ -7,7 +7,7 @@ Important: this is a temporary page! This page and most of it's sub-pages will b
 How to create a new app idea?
 
 * In the upper right corner, press the EDIT button. It will start to edit this page.
-* Copy-paste the last link markdown. (Include an empty row between ideas.)
+* Copy-paste the last link markdown.
 * Increment the counters (both in the the title and the link, don't use spaces in the link, but you can add a custom title, as that is just a text).
 * Save the page.
 * Click on the newly created App idea link and edit the new page.
@@ -15,6 +15,5 @@ How to create a new app idea?
 
 Please consider our limited experience and time-frame while proposing ideas.
 
-[App idea 0](App-idea-0)
-
-[App idea 1](App-idea-1)
+* [App idea 0](App-idea-0)
+* [App idea 1](App-idea-1)
