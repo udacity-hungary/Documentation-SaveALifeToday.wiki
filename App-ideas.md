@@ -16,3 +16,4 @@ How to create a new app idea?
 Please consider our limited experience and time-frame while proposing ideas.
 
 [App idea 0](App-idea-0)
+[App idea 1](App-idea-1)
