@@ -10,4 +10,5 @@ It seems it is not possible to assign people to TODO items, so I only added the 
 # Way of working
 
 Please use English on these wiki pages, reason: Wiki is public and belongs to the repository, i.e. the whole world can access to it. And as our plan is to take over the world, it makes sense that they understand us :-)
+
 [Branching strategy](Branching-strategy)
