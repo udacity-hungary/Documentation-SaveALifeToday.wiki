@@ -1,0 +1,16 @@
+Important: this is a temporary page! This page and most of it's sub-pages will be removed after the App selection (exception: the selected apps description will obviously stay). This has some consequences:
+
+* Don't store long-term information here.
+* You can write Hungarian :-)
+* Would you write Hungarian, you have to translate it if your idea is selected ;-)
+
+How to create a new app idea?
+
+* In the upper right corner, press the EDIT button. It will start to edit this page.
+* Copy-paste the last link markdown.
+* Increment the counter.
+* Save the page.
+* Click on the newly created App idea link and edit the new page.
+* Please be gentle and don't overwrite the others' ideas :-)
+
+[App idea 0](App-idea-0)
