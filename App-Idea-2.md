@@ -6,11 +6,11 @@ Az alkalmazásban gazdik jelezhetnék, ha eltűnt kisállatuk, illetve talált, 
 
 ## Megvalósítás
 
-Activity_1: A keresett, megtalált állatok böngészése mindenféle szempont szerint
-Activity_2: Bejelentő lap, megtalálás, eltűnés bejelentése kép- és adatfeltöltéssel
-Activity_Stats: Lehetne egy olyan felület, ami mutatja az app által megtalált állatok számát, meg hasonlókat, ez lehet egy kis kedvcsináló. Sőt, ha van rá igény, itt lehetne akár userStats is, ami esetleg ösztönöz az aktivitásra.
-Preferences_Activity: minden, ami értesítés, plusz személyes adatok, plusz engedélyek
-Service: Ha van net (mobil, wifi beállítás alapján) frissíti hely alapon a keresett, megtalált állatok listáját, ha úgy van beállítva, akár értesítést is dob a felhasználónak.
+* Activity_1: A keresett, megtalált állatok böngészése mindenféle szempont szerint
+* Activity_2: Bejelentő lap, megtalálás, eltűnés bejelentése kép- és adatfeltöltéssel
+* Activity_Stats: Lehetne egy olyan felület, ami mutatja az app által megtalált állatok számát, meg hasonlókat, ez lehet egy kis kedvcsináló. Sőt, ha van rá igény, itt lehetne akár userStats is, ami esetleg ösztönöz az aktivitásra.
+* Preferences_Activity: minden, ami értesítés, plusz személyes adatok, plusz engedélyek   
+* Service: Ha van net (mobil, wifi beállítás alapján) frissíti hely alapon a keresett, megtalált állatok listáját, ha úgy van beállítva, akár értesítést is dob a felhasználónak.
 
 ## Kockázatok
 
