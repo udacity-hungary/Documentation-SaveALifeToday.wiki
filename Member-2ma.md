@@ -1,3 +1,5 @@
+@Tom
+
 **Tudok segíteni**
 * Android fejlesztés
     (korábbi tapasztalat, dagger, rx, architecture components, unit test, instrumented unit test, ui test nem annyira még, de szívesen neki állok)
