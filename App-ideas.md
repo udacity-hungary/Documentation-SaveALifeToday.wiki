@@ -15,9 +15,10 @@ How to create a new app idea?
 
 Please consider our limited experience and time-frame while proposing ideas.
 
-* [App idea 0](App-idea-0)
-* [App idea 1](App-idea-1)
-* [App idea 2](App-Idea-2)
-* [App idea 3](App-Idea-3)
-* [App idea 4](App-Idea-4)
-* [App idea 5](App-Idea-5)
+* [App idea 0 - Lottó](App-idea-0)
+* [App idea 1 - Véradó](App-idea-1)
+* [App idea 2 - Kisállat](App-Idea-2)
+* [App idea 3 - Futós](App-Idea-3)
+* [App idea 4 - Gyógyszer](App-Idea-4)
+* [App idea 5 - Instagram](App-Idea-5)
+* [App idea 6 - Játék](App-Idea-6)
