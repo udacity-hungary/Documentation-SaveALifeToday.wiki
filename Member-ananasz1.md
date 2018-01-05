@@ -1,4 +1,10 @@
 Mivel az előző kurzust teljesen kezdőként csináltam végig, így azt hiszem, most is teljesen kezdő vagyok, csak több rálátással és motivációval. Leginkább ebben a projektben is tanulni szeretnék. Sajnos időhány miatt az első 3-4 hétben nem tudtam foglalkozni a mostani anyaggal, így egyelőre a 8. leckénél járok. Emiatt elsősorban arra szeretnék koncentrálni, hogy az ottani anyagot jól megértsem.
-Viszont szeretnék lépést tartani itt a folyamattal, így amiben esetleg részt tudok venni, az a női szépérzék felhasználása - user interface-en agyalni, egyéb kreatív ötletelés, valamint szívesen tesztelek is.
+
+Viszont szeretnék lépést tartani itt a folyamattal, így amiben esetleg részt tudok venni:
+- a női szépérzék felhasználása - user interface-en agyalni
+- egyéb kreatív ötletelés 
+- szívesen tesztelek is
+
 A kódot is szeretném folyamatosan figyelni, de arra nem merek kósza ígéretet tenni, hogy a megértése, megtanulása mellett a megírásában is aktívan részt veszek.
-Amúgy amit itt nem használunk, majd egy következő appban: túra, fotózás, minden, ami kütyü, és mindig mindenről tudom, hogy hol van :)
+
+Amúgy amit itt nem használunk, majd egy következő appban: túra, fotózás, minden, ami kütyü, és a szuperhős képességem: mindig mindenről tudom, hogy hol van :)
