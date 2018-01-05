@@ -20,3 +20,5 @@ Másik nehézség/kockázat, hogy ehhez támogató kell, bár az egészséges é
 ## Megjegyzések
 
 Feel free to add some more idas or comments.
+
+A létező app, ha jól emlékszem a Charity Miles volt.
