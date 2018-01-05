@@ -7,7 +7,7 @@ Az alkalmazásban rögzíteni tudod, ha futsz. Ez a része egy klasszikus futós
 ## Megvalósítás
 
 * Activity_1: Személyes statok, mennyit futottál, mennyi idő alatt, hány kalóriát égettél el, mennyire mozogsz rendszeresen, kiket támogattál eddig és milyen mértékben.
-*Activity_2: Térképes rész, ami a kedvenc futós helyeidet, esetleges egyéb jótékony vagy sima futásokat tartalmazza
+* Activity_2: Térképes rész, ami a kedvenc futós helyeidet, esetleges egyéb jótékony vagy sima futásokat tartalmazza
 * Activity_Stats: megmutatja, hogy állnak az egyes gyűjtések, lehetnek ranglisták, stb.
 * Preferences_Activity: Saját fiók beállítása és minden más.
 
