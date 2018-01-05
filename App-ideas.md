@@ -1,25 +1,19 @@
-Important: this is a temporary page! This page and most of it's sub-pages will be removed after the App selection (exception: the selected apps description will obviously stay). This has some consequences:
+# Ötlet
+Az appba regisztrált személyeket a felmerülő vészhelyzet (elsősegély kérés, tűz, rablás, erőszak, műszaki mentés) jellege alapján az app segítséghez juttatja. A felmerülő segítségkérő igény kezeléséhez a www.112.hu egységes segélyhívó szervezet operátorával működhetne együtt az alkalmazás.
+# Megvalósítás
+## Navigation Drawer + viewpager
+### Navigation Drawer menü főbb elemei:
+* főoldal
+* felhasználói profil beállítása: személyi adatok, egészségügyi adatok, 
+* beállítások: a telefon egyedi hang, hosszan nyomás, vagy rázás hatás érzékelésének beállítási lehetősége, instant üzenetek rögzítési lehetősége különböző helyzetekre
+* 112: diszpécserszolgálat vagy szolgáltató tájékoztató adatai ahová befut a jelzés szervezetek, vagy magánszemély, akinek a részére szintén érdemes üzenetet küldeni
+* szokásos menü elemek: elérhetőség, kilépés esetleg smart watch funkciók 
 
-* Don't store long-term information here.
-* You can write Hungarian :-)
-* Would you write Hungarian, you have to translate it if your idea is selected ;-)
+### View pager lapok:
+* főoldal: veszély jelzési gombok, melyek érintésekor a megfelelő üzenet továbbításra kerül, a 112 – operátorának, vagy a megadott magánszemélynek GPS koordinátákkal együtt
+* lebegő leállító gomb, arra az esetre ha időközben mégsem szeretnénk küldeni a jelzést
+* térkép: saját hely beállításhoz, útvonaltervezéshez 
+* közösségi funkciók használata (üzenetküldés  a 112 operátoraival, megosztás)
 
-How to create a new app idea?
-
-* In the upper right corner, press the EDIT button. It will start to edit this page.
-* Copy-paste the last link markdown.
-* Increment the counters (both in the the title and the link, don't use spaces in the link, but you can add a custom title, as that is just a text).
-* Save the page.
-* Click on the newly created App idea link and edit the new page.
-* Please be gentle and don't overwrite the others' ideas :-)
-
-Please consider our limited experience and time-frame while proposing ideas.
-
-* [App idea 0 - Lottó](App-idea-0)
-* [App idea 1 - Véradó](App-idea-1)
-* [App idea 2 - Kisállat](App-Idea-2)
-* [App idea 3 - Futós](App-Idea-3)
-* [App idea 4 - Gyógyszer](App-Idea-4)
-* [App idea 5 - Instagram](App-Idea-5)
-* [App idea 6 - Játék](App-Idea-6)
-* [App idea 7 - Mozogj egyszerre](App-Idea-7)
+Kockázatok
+Az app első fázisát érdemes lenne csak a 112 -re alapozni, kérdés, hogy kiadták – e már valakinek az app megvalósítását. 
