@@ -20,4 +20,4 @@ Személyiség:
 * ne tévesszen meg, hogy mindenbe beleszólok, vannak olyan dolgok, amikhez nem értek, de erről őszinte vagyok :-)
 * igen, többet írtam, mint amennyit a többiektől elvárok, ez is hiba :-)
 
-[App Idea 0](App-Ideas)
+[App Idea 0](App-Idea 0)
