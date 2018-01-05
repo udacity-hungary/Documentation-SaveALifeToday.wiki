@@ -1,0 +1,1 @@
+A lelkes megfigyelő státuszát tudom csak vállalni. :)
