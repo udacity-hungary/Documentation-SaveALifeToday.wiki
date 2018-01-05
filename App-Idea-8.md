@@ -1,4 +1,4 @@
-# Ötlet
+# Ötlet : 112 segélyhívó
 Az appba regisztrált személyeket a felmerülő vészhelyzet (elsősegély kérés, tűz, rablás, erőszak, műszaki mentés) jellege alapján az app segítséghez juttatja. A felmerülő segítségkérő igény kezeléséhez a www.112.hu egységes segélyhívó szervezet operátorával működhetne együtt az alkalmazás.
 # Megvalósítás
 ## Navigation Drawer + viewpager
