@@ -19,3 +19,5 @@ Személyiség:
 * a fenti párosul azzal, hogy nagyon sűrűn és könnyen viccet csinálok a dolgokból (igen, sok személyiséghibám van), a hülye poénokon se sértődjetek meg légyszi
 * ne tévesszen meg, hogy mindenbe beleszólok, vannak olyan dolgok, amikhez nem értek, de erről őszinte vagyok :-)
 * igen, többet írtam, mint amennyit a többiektől elvárok, ez is hiba :-)
+
+[App Idea 0](App-Ideas)
