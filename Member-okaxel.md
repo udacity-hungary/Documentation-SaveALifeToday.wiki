@@ -1,3 +1,5 @@
+@Axel
+
 Végzettségem szerint jogász vagyok és tanár. Jó kérdés, mit keresek itt??? Valójában a gimnázium óta kisebb-nagyobb programozási melókból éltem sokáig, ezek főleg webes cuccok voltak, illetve mindenféle más. Teljesen autodidakta módon tanultam programozni annak minden előnyével és hátrányával együtt. 😉 
 
 **Amiben tudok segíteni:** szívesen megírok olyan egyszerű részeket, ami másoknak már esetleg derogál. Jól viselem a kritikát és hajlandó vagyok tanulni a hibáimból - feltéve, hogy belátom őket. 😎 
