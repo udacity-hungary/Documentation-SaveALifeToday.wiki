@@ -19,3 +19,8 @@ Az app nem csak androidos fejlesztést foglal magában, hanem egy webes felület
 ## Megjegyzések
 
 Ha valami elkerülte a figyelmem, ide írd be nyugodtan.
+
+## Footer
+
+A talált és eltűnt állatok GPS koord-al történő helymeghatározása, illetve a bejelentések egyedi megosztási lehetőségeinek elősegítése is fontos lehet a közösségi oldalakon vagy olyan személyekkel, akiket érdekelhet az információ. 
+/az állatvédő szervezetek és menhelyek bevonásával az állatok adoptálásának elősegítésére is lehetőség lenne/ 
