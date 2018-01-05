@@ -23,3 +23,4 @@ Please consider our limited experience and time-frame while proposing ideas.
 * [App idea 5 - Instagram](App-Idea-5)
 * [App idea 6 - Játék](App-Idea-6)
 * [App idea 7 - Mozogj egyszerre](App-Idea-7)
+* [App idea 8 - Segélyhívó](App-Idea-8)
