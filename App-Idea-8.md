@@ -13,7 +13,7 @@ Az appba regisztrált személyeket a felmerülő vészhelyzet (elsősegély kér
 * főoldal: veszély jelzési gombok, melyek érintésekor a megfelelő üzenet továbbításra kerül, a 112 – operátorának, vagy a megadott magánszemélynek GPS koordinátákkal együtt
 * lebegő leállító gomb, arra az esetre ha időközben mégsem szeretnénk küldeni a jelzést
 * térkép: saját hely beállításhoz, útvonaltervezéshez 
-* közösségi funkciók használata (üzenetküldés  a 112 operátoraival, megosztás)
+* közösségi funkciók használata (üzenetváltás  a 112 operátoraival, megosztás)
 
 Kockázatok
 Az app első fázisát érdemes lenne csak a 112 -re alapozni, kérdés, hogy kiadták – e már valakinek az app megvalósítását. 
