@@ -1,4 +1,4 @@
-Hello my name is Gergely... Ágnecz... Gergely... :D
+@geri
 
 # Amikben tudok segíteni:
 * Android || JAVA fejlesztés,
