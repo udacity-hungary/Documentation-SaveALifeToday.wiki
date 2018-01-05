@@ -23,6 +23,7 @@ Tehát a cél, hogy jóval kevesebbet írjatok, mint amit eddig én :-) Csak a l
 * [gxlinda](Member-gxlinda)
 * [missus](Member-missus)
 * [mrpeny](Member-mrpeny)
+* [nagyzsolt1989](nagyzsolt1989-mrpeny)
 * [okaxel](Member-okaxel)
 * [sborde](Member-sborde)
 * [vokod](Member-vokod)
