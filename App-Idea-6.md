@@ -8,5 +8,7 @@ Ezekből majd egyet kifejtek, egyelőre ötlet szinten:
 * * Beállítható tábalméret
 * * állítható / véletlenszerű képcsomagok
 * * több háttérkép, több kártyaháttér, zene, effektek, animációk, bármi jöhet, semmi sem kötelező :-)
+* * rekordok tárolása (hány fordításból találtad ki)
+* * pontozás, akár achievementek (pl. 10 játékot megcsináltál 20 lépés alatt egymás után), stb, stb
 * [Sliding puzzle](https://en.wikipedia.org/wiki/Sliding_puzzle)
 * Sliding puzzle variáció: [Klotski](https://en.wikipedia.org/wiki/Klotski)
