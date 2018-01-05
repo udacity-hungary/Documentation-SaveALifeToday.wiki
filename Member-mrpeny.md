@@ -5,7 +5,7 @@
 
 **Soft skills**
 * Nap közben is elérhető vagyok, mert rugalmas a munkaidőm
-* Jól megy a kapcsolatépítés, értékesítés, emberi kommunikáció. Mindenkivel megtalálom a közös nevezőt.
+* Jól megy a kapcsolatépítés, értékesítés, tárgyalás, emberi kommunikáció. Mindenkivel megtalálom a közös nevezőt.
 
 **Hard skills (volt már közöm hozzájuk)**
 * HTML, CSS, SQL, MySql, JavaScript
