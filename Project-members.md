@@ -16,7 +16,7 @@ Tehát a cél, hogy jóval kevesebbet írjatok, mint amit eddig én :-) Csak a l
 * [Anachen](Member-Anachen)
 * [ananasz1](Member-ananasz1)
 * [ArchiCat](Member-ArchiCat)
-* [arsyee](Member-arsyee) <-- rossz példa, nem kell annyit írni, mint ő!!!
+* [arsyee](Member-arsyee)
 * [cadmonadam](Member-cadmonadam)
 * [csabafarkas](Member-csabafarkas)
 * [dawnie8](Member-dawnie8)
