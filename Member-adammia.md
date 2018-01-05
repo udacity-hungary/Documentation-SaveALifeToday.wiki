@@ -1,4 +1,4 @@
-Minőségbiztosítási és közgazdasági háttérrel rendelkező informatikus vagyok. Megfigyelem az üzleti folyamatokat, majd minőségbiztosítási és IT eszközök segítségével egyszerűsítem azokat a magasabb teljesítmény és a költséghatékonyság elérése érdekében. 
+Minőségbiztosítási és közgazdasági háttérrel rendelkező informatikus vagyok. 
 
 Amihez értek és releváns infó lehet: 
 Html, CCS, MySQL, PHP, OOP, Bootstrap, Dreamweaver, Drupal, WordPress, ISO 27001, ISO 21500, FMEA, 8D, 6Sigma, Android-Java: Basic kurzus + Udemy-s java tanfolyamok
