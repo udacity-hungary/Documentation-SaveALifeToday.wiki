@@ -6,3 +6,4 @@ Végzettségem szerint jogász vagyok és tanár. Jó kérdés, mit keresek itt?
 * Az apphoz kapcsolódó valamennyi jogi dolognak utána nézek, megoldom, stb. Szívesen írok hatályos jognak megfelelő adatkezelési szabályzatot, meg minden ilyesmit.
 * Szeretem a kreatív dolgokat, illetve - mivel elég sok projektet gründolok házilag, barátokkal - van egy csomó free-for-commerce szinten ingyen használható anyagot tartalmazó oldal a fejemben.
 * A legelszálltabb ötletet is szívesen gondolom tovább - véleményem szerint ebben elég jó vagyok - remélem, itt is "aprópénzre" váltható ez a képességem.
+* Tudok analizálóként és megoldáskeresőként is gondolkodni.
