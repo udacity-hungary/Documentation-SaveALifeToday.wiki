@@ -14,3 +14,6 @@ Az appba regisztrált önkéntes véradókat a felmerülő igény helyszíne ala
 
 ### Kockázatok
 * Az app alapfeltétele, hogy az OVSZ-szel együtt tudjunk működni. Kapcsolat van, ha ezt az appot választjuk, megkeressük az illetékeseket az OVSZ-nél. Ezzel sajnos némi időt veszítünk.
+
+### UPDATE
+* Felvettük a kapcsolatot az OVSZ-szel és tetszik nekik az ötlet. Van is valami alap adatbázisuk, amiből dolgoznak. Lesz egy találkozó velük.
