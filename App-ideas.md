@@ -1,26 +1,25 @@
-Important: this is a temporary page! This page and most of it's sub-pages will be removed after the App selection (exception: the selected apps description will obviously stay). This has some consequences:
+We selected which idea to implement, so as promised I'm moving that description here and removing the rest of the ideas.
 
-* Don't store long-term information here.
-* You can write Hungarian :-)
-* Would you write Hungarian, you have to translate it if your idea is selected ;-)
+Please don't write new ideas any more. We'll decide if we want to translate stuff.
 
-How to create a new app idea?
+Note: the removed pages are not _completely_ lost, I created an [archive branch](https://github.com/udacity-hungary/Dummy-Repository/tree/archive) and copied over the text [here](https://github.com/udacity-hungary/Dummy-Repository/blob/archive/archive/app_ideas.md).
 
-* In the upper right corner, press the EDIT button. It will start to edit this page.
-* Copy-paste the last link markdown.
-* Increment the counters (both in the the title and the link, don't use spaces in the link, but you can add a custom title, as that is just a text).
-* Save the page.
-* Click on the newly created App idea link and edit the new page.
-* Please be gentle and don't overwrite the others' ideas :-)
+## Save a life today
 
-Please consider our limited experience and time-frame while proposing ideas.
+### Ötlet
+Az appba regisztrált önkéntes véradókat a felmerülő igény helyszíne alapján az app kiértesíti. A felmerülő igény kezeléséhez az Országos Vérellátó Szolgálattal működne együtt az alkalmazás.
 
-* [App idea 0 - Lottó](App-idea-0)
-* [App idea 1 - Véradó](App-idea-1)
-* [App idea 2 - Kisállat](App-Idea-2)
-* [App idea 3 - Futós](App-Idea-3)
-* [App idea 4 - Gyógyszer](App-Idea-4)
-* [App idea 5 - Instagram](App-Idea-5)
-* [App idea 6 - Játék](App-Idea-6)
-* [App idea 7 - Mozogj egyszerre](App-Idea-7)
-* [App idea 8 - Segélyhívó](App-Idea-8)
+### Megvalósítás
+* Activity 1 - vagy swipeolható popup-ok?: bemutatjuk hogyan kell használni az appot (add meg az adataidat >> az app megnézi szükség van-e rád >> ha kapsz értesítőt, lehetőség szerint menj el vért adni) 
+* Activity 2 - vagy csak egy kötelező felugró ablak?: vércsoport adatok, testsúly, életkor és nem megadása
+* Activity 3: Google Maps, amely megmutatja, hogy a user x km-es körzetében lévő véradó helyeken van-e szükség az ő vércsoportjára - az adatok az OVSZ-től jönnének
+* Activity 4: settings - módosíthatja a korábban megadott adatait, beállíthatja, hogy kéri-e hogy jelezzen neki a szoftver, vagy éppen ne (mert pl. nyaral és nem elérhető)
+* Activity 5: statisztika - megadhatja, hogy hol, mikor, mennyi vért adott. A dátum és az alapadatok alapján az app nem fog neki jelezni, ha az előírt időtartam még nem járt le, lásd [LINK](http://www.ovsz.hu/sites/ovsz.hu/files/veradas_dokumentum/veradas_cikk_alt20160705_1.pdf)
+* Adatbázis: tárolja a mentett értékeket.
+* Background/scheduled task: Google Maps-re adatok megjelenítése, notification kezelése.
+
+### Kockázatok
+* Az app alapfeltétele, hogy az OVSZ-szel együtt tudjunk működni. Kapcsolat van, ha ezt az appot választjuk, megkeressük az illetékeseket az OVSZ-nél. Ezzel sajnos némi időt veszítünk.
+
+### UPDATE
+* Felvettük a kapcsolatot az OVSZ-szel és tetszik nekik az ötlet. Van is valami alap adatbázisuk, amiből dolgoznak. Lesz egy találkozó velük.
