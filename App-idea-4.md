@@ -4,8 +4,8 @@ Egy alkalmazáson belül rögzíthető lenne, hogy betegség esetén a felhaszn�
 **Megvalósítás:**
 Egyéni preferencia, én szeretem a tab-os megoldást, de lehet,h ogy más lesz parktikusabb.
 - bejelentkezési felület: itt megadható adatok (kor, nem, egyéb, amit hasznosnak ítélünk)
-- Gyógyszerek: itt hozzáadhatóak és időzíthetőek a gyógyszerek
-- Kezelések: kezelés típusa, helyszíne, időpontja rögzíthető
+- Gyógyszerek: itt hozzáadhatóak és időzíthetőek a gyógyszerek (notification)
+- Kezelések: kezelés típusa, helyszíne (Google Maps), időpontja (notification) rögzíthető
 - Dokumentumok: kezelési naplók, zárójelentések, beutalók, egyéb kacsolódó dokumentumok rögzíthetők, tag-ekkel elláthatók
 - Stat: itt adott időintervallumra szűrve lekérhető az előzőekből bármelyik adat
 
