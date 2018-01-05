@@ -15,5 +15,5 @@ Az appba regisztrált személyeket a felmerülő vészhelyzet (elsősegély kér
 * térkép: saját hely beállításhoz, útvonaltervezéshez 
 * közösségi funkciók használata (üzenetváltás  a 112 operátoraival, megosztás)
 
-Kockázatok
-Az app első fázisát érdemes lenne csak a 112 -re alapozni, kérdés, hogy kiadták – e már valakinek az app megvalósítását. 
+# Kockázat
+Az app első fázisát érdemes lenne csak a 112 -re alapozni, kérdés, hogy kiadták – e már valakinek az app megvalósítását. Magyar piac befogadja e. 
