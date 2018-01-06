@@ -23,3 +23,7 @@ Az appba regisztrált önkéntes véradókat a felmerülő igény helyszíne ala
 
 ### UPDATE
 * Felvettük a kapcsolatot az OVSZ-szel és tetszik nekik az ötlet. Van is valami alap adatbázisuk, amiből dolgoznak. Lesz egy találkozó velük.
+
+## Resources
+
+* [Similar apps](Similar-apps)
