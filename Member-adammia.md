@@ -11,4 +11,4 @@ UX design:
 UI design:
 felhasználó-elemzés, design-kutatás, grafikai munka, felhasználói felület kialakítása, felület adaptálása különböző kijelzőméretre
 
-Személyiség: nagyon sok információt összegyűjtök, a bonyolult dolgok megértése általában egyszerűen megy, de ez fordítva is jellemző rám. Mindent szó szerint értek, néha nehezemre esik a kétértelműség megértése. Jelenleg szűk keresztmetszet számomra az idő, mert csak este 18-tól tudok számítógép közelben lenni. Szűk határidők vállalása emiatt problémába ütközhet.
+Személyiség: nagyon sok információt összegyűjtök. Legfőbb erősségemnek a stratégiai gondolkodásom és minőség orientált látásmódom számít, valamint az, hogy megosztom az információkat a társaimmal és őket is ugyanerre ösztönzöm. Jelenleg szűk keresztmetszet számomra az idő, mert csak este 18-tól tudok számítógép közelben lenni. Határidők vállalása emiatt problémába ütközhet.
