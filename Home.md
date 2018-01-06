@@ -23,3 +23,4 @@ Please use English on these wiki pages, reason: Wiki is public and belongs to th
 Useful descriptions of small topics, like
 
 [How-to add images to this Wiki](HOWTO-Adding-images)
+[How-to create a new page](HOWTO-Creating-a-page)
