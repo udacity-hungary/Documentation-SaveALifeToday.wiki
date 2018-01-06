@@ -7,6 +7,8 @@ I'm going to create a couple of pages to experiment with the structure...
 Please find the currently open TODOs on the [Project Board](https://github.com/orgs/udacity-hungary/projects/1)
 It seems it is not possible to assign people to TODO items, so I only added the owner names as notes. This also means no notification if you get an assigned task. (Anyway I'm not a boss, so you will volunteer for tasks.)
 
+* [Architecture](Architecture)
+* [Design](Design)
 * [App Ideas](App-ideas)
 * [Project members](Project-members)
 
