@@ -10,7 +10,7 @@ This document describes our branching strategy. We try to keep our strategy simp
 
 ## Branch naming convention
 
-Use `feature` prefix when creating a new feature branch and `bugfix` prefix when creating a new bugfix branch. Please choose a name that identifies the feature or bug you are working on. Bugs can be identified either by their issue number or by a name that describes the issue. When you are working in a sub-feature, please use the following naming convention: `feature/main-feature/sub-feature` Use lower case letters with dash separator. 
+Use `feature` prefix when creating a new feature branch and `bugfix` prefix when creating a new bugfix branch. Please choose a name that identifies the feature or bug you are working on. Bugs can be identified either by their issue number or by a name that describes the issue. When you are working on a sub-feature, please use the following naming convention: `feature/main-feature/sub-feature` Use lower case letters with dash separator. 
 
 #### Don’t’s
 * `myfeature/this-feature-name-got-way-too-long-sorry`
