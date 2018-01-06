@@ -32,7 +32,7 @@ When a feature is assigned to your team, one of your fellow team members should 
 
 The new branch needs to be pushed to Github and then the rest of team can pull the new branch. This ensures that you don't create the same branch multiple times. 
 
-When your team is finished developing a feature and you feel your code is ready to be merged into `develop` than do the following:
+When your team is finished developing a feature and you feel your code is ready to be merged into `develop` then do the following:
 1. Push all your changes to Github
 2. Let one of the code reviewers know that you are finished
 3. After your code is successfully reviewed, it is merged into `develop` by the reviewer
