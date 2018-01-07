@@ -43,9 +43,8 @@ Legal stuff, link to OVSZ, Credits, etc.
 
 ## Preference
 
-### User personal data
-
-### Settings
+* User personal data
+* Settings
 
 ## Database
 
