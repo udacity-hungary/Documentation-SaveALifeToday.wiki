@@ -22,8 +22,8 @@ Use `feature` prefix when creating a new feature branch and `bugfix` prefix when
 * `feature/shopping-module/customer-review`
 * `feature/logs-module`
 * `feature/logs-module/sync-logs-charts`
-* `feature/bug-fix/issue1475`
-* `feature/bug-fix/customers-table-not-updating`
+* `bugfix/issue1475`
+* `bugfix/customers-table-not-updating`
 
 ## Working on features
 We probably won't be able to work on each feature individually due to the size of our organization. Smaller teams will be created and each team can work on a feature.
