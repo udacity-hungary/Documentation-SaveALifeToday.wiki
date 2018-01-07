@@ -12,7 +12,7 @@ Main entry point of the App. If this is the first start, calls the OnboardActivi
 Content:
 * some welcome graphic
 * counter (when is it possible to donate)
-* short list of near places
+* short list of nearby locations
 
 ## OnboardActivity
 
@@ -20,8 +20,8 @@ Starts UserActivity when finishes. Cannot be reached later.
 
 ## MapActivity extends BaseActivity
 
-* Half screen map with near Donation Places
-* List of places under that with button to "Navigate to this place"
+* Half screen map with near Donation Locations
+* List of locations under that with button to "Navigate to this place"
 
 ## UserActivity extends BaseActivity
 
@@ -40,5 +40,17 @@ List of donations, etc.
 Legal stuff, link to OVSZ, Credits, etc.
 
 # Persistence
+
+## Preference
+
+### User personal data
+
+### Settings
+
+## Database
+
+### Locations
+
+### Donation history
 
 # Services
