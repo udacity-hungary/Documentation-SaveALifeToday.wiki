@@ -31,3 +31,14 @@ Personal user data. (Blood type, temporary exclusion, etc.)
 
 Settings.
 
+## StatisticsActivity extends BaseActivity
+
+List of donations, etc.
+
+## InfoActivity
+
+Legal stuff, link to OVSZ, Credits, etc.
+
+# Persistence
+
+# Services
