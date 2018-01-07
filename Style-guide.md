@@ -1,6 +1,7 @@
 I admit I'm behind schedule with this, here are some notes copied over from #architecture until someone formats it:
 
 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
+
 [AOSP Java Code Style for Contributors](https://source.android.com/setup/code-style)
 * XML-ben nyomkodjuk a sorrend és tabolás gombokat nagy erővel.
 * 4 space :-)
