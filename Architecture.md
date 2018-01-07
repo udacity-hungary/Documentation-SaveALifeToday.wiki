@@ -1,17 +1,27 @@
+# UI Structure
+
 ## abstract BaseActivity
 
 * Implements the NavigationDrawer. Most Activities are inherited from this.
 * All Activities can be reached from NavigationDrawer, except OnboardActivity.
 
-# UI Structure
-
 ## MainActivity extends BaseActivity
 
 Main entry point of the App. If this is the first start, calls the OnboardActivity immediately.
 
+Content:
+* some welcome graphic
+* counter (when is it possible to donate)
+* short list of near places
+
 ## OnboardActivity
 
 Starts UserActivity when finishes. Cannot be reached later.
+
+## MapActivity ectends BaseActivity
+
+* Half screen map with near Donation Places
+* List of places under that with button to "Navigate to this place"
 
 ## UserActivity extends BaseActivity
 
