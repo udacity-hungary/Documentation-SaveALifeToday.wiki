@@ -7,5 +7,5 @@
 
 **Amiben segítenék:**
 * Leginkább megfigyelőként vagyok jelen, de menet közben lehet, hogy majd lesz valami nekem való feladat is, amit elvállalhatok
-* Különféle technológiákat, programnyelveket próbáltam már ki, mindenhez értek egy kicsit – ami jelen esetben nem a legelőnyösebb, mivel ahogy látom, inkább bizonyos területek szakérőire van szükség 😅
+* Különféle technológiákat, programnyelveket próbáltam már ki, mindenhez értek egy kicsit – ami jelen esetben nem a legelőnyösebb, mivel ahogy látom, inkább bizonyos területek szakértőire van szükség 😅
 * Elég kritikus vagyok, és szeretek hülyebiztos programokat írni, szóval lehet, hogy a user-testing lesz az én terepem 😁
