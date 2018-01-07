@@ -18,7 +18,7 @@ Content:
 
 Starts UserActivity when finishes. Cannot be reached later.
 
-## MapActivity ectends BaseActivity
+## MapActivity extends BaseActivity
 
 * Half screen map with near Donation Places
 * List of places under that with button to "Navigate to this place"
