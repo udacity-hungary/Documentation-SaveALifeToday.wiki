@@ -57,3 +57,7 @@ Legal stuff, link to OVSZ, Credits, etc.
 ### Donation history
 
 # Services
+
+## Database updater
+
+## NotificationService
