@@ -1,6 +1,6 @@
 I admit I'm behind schedule with this, here are some notes copied over from #architecture until someone formats it:
 
-* Valami Android Style Guide (Java) van, ugye?
+* Valami Android Style Guide (Java) van, ugye? Kellene egy link...
 * XML-ben nyomkodjuk a sorrend és tabolás gombokat nagy erővel.
 * 4 space :-)
 * Értelmes neveket adjunk.
