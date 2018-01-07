@@ -51,6 +51,9 @@ Legal stuff, link to OVSZ, Credits, etc.
 
 ### Locations
 
+* List of all locations
+* List of locations, where specific blood types are missing
+
 ### Donation history
 
 # Services
