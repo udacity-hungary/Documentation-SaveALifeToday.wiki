@@ -11,6 +11,7 @@ It seems it is not possible to assign people to TODO items, so I only added the 
 * [Design](Design)
 * [App Ideas](App-ideas)
 * [Project members](Project-members)
+* [Project timeline](Project-timeline)
 
 # Way of working
 
