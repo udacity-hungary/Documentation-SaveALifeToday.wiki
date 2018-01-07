@@ -58,6 +58,6 @@ Legal stuff, link to OVSZ, Credits, etc.
 
 # Services
 
-## Database updater
+## DatabaseUpdaterService
 
 ## NotificationService
