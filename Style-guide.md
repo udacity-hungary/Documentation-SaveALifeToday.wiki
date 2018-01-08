@@ -10,6 +10,7 @@ Not covered:
 * Use: Reformat code, Auto-indent lines and Rearrange code before commit
 * Naming conventions: I haven't found any good guideline, yet, [here is something to read](https://stackoverflow.com/questions/12870537/android-naming-convention)
 * No lint warnings in commits!
+* No hardcoded values! (Introduce constants/resources.)
 
 * Ha lehet, akkor én preferálom a pure függvényeket. Azaz utility függvények legyenek static-ok és adjuk át nekik paraméterként, ami kell nekik. Kivéve, ha a függvény egyértelműen az adott objektumon operál, akkor persze nem kell erőltetni a static-ot. (ezek előbb-utóbb úgyis utility classokban lesznek)
 * al-csomagok: csoportosítsuk a class-okat értelemszerűen (lásd package-private láthatóság)
