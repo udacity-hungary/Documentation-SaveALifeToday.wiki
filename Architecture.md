@@ -1,11 +1,11 @@
 # UI Structure
 
-## abstract BaseActivity
+## abstract [BaseActivity](Activity-Base)
 
 * Implements the NavigationDrawer. Most Activities are inherited from this.
 * All Activities can be reached from NavigationDrawer, except OnboardActivity.
 
-## MainActivity extends BaseActivity
+## [MainActivity](Activity-Main) extends BaseActivity
 
 Main entry point of the App. If this is the first start, calls the OnboardActivity immediately.
 
@@ -14,49 +14,49 @@ Content:
 * counter (when is it possible to donate)
 * short list of nearby locations
 
-## OnboardActivity
+## [OnboardActivity](Activity-Onboard)
 
 Starts UserActivity when finishes. Cannot be reached later.
 
-## MapActivity extends BaseActivity
+## [MapActivity](Activity-Map) extends BaseActivity
 
 * Half screen map with near Donation Locations
 * List of locations under that with button to "Navigate to this place"
 
-## UserActivity extends BaseActivity
+## [UserActivity](Activity-User) extends BaseActivity
 
 Personal user data. (Blood type, temporary exclusion, etc.)
 
-## SettingsActivity
+## [SettingsActivity](Activity-Settings)
 
 Settings.
 
-## StatisticsActivity extends BaseActivity
+## [StatisticsActivity](Activity-Statistics) extends BaseActivity
 
 List of donations, etc.
 
-## InfoActivity
+## [InfoActivity](Activity-Info)
 
 Legal stuff, link to OVSZ, Credits, etc.
 
 # Persistence
 
-## Preference
+## [Preference](Preferences)
 
 * User personal data
 * Settings
 
 ## Database
 
-### Locations
+### [Locations](Database-Donation-locations)
 
 * List of all locations
 * List of locations, where specific blood types are missing
 
-### Donation history
+### [Donation history](Database-Donation-history)
 
 # Services
 
-## DatabaseUpdaterService
+## [DatabaseUpdaterService](Service-DatabaseUpdater)
 
-## NotificationService
+## [NotificationService](Service-Notification)
