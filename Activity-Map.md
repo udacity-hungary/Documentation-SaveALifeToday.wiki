@@ -1,5 +1,5 @@
 Responsible: @Dani (vokod on Github). 
-Will upload something until Tuesday morning. Feel free to tear it to pieces 😃  
+Feel free to tear it to pieces 😃  
 I implemented the initial version according to @moncsi's design (blood_v1.jpg) on 08th of January.
 
 The activity can show one or more blood donation locations on a fullscreen mapview. So far the locations are marked by a default GoogleMap marker.
