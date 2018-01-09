@@ -1,0 +1,1 @@
+Responsible @Axel (okaxel in GitHub). I nade myself responsible. Feel free to question this if you feel the fire inside. By the way I'm open to any good ide, how to arrange the content of this activity. I'll find out till the evening of thursday.
