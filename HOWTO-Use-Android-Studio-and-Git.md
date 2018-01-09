@@ -1,0 +1,1 @@
+[![Android Studio és GIT](http://img.youtube.com/vi/oaZf50J95WQ/0.jpg)](http://www.youtube.com/watch?v=oaZf50J95WQ)
