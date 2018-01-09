@@ -27,3 +27,4 @@ Useful descriptions of small topics, like
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [How-to add images to this Wiki](HOWTO-Adding-images)
 * [How-to create a new page](HOWTO-Creating-a-page)
+* [How-to use Android Studio and Git (HUN)](HOWTO-Use-AS-Git)
