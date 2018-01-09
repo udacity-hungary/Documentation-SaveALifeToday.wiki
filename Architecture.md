@@ -51,7 +51,7 @@ Legal stuff, link to OVSZ, Credits, etc.
 ### [Locations](Database-Donation-locations)
 
 * List of all locations
-* List of locations, where specific blood types are missing
+* List of locations, where specific blood types are missing (rejected by OVSZ not to distract donors giving blood when there is no shortage)
 
 ### [Donation history](Database-Donation-history)
 
