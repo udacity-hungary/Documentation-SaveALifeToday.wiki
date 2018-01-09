@@ -6,6 +6,6 @@ I implemented the initial version according to @moncsi's design (blood_v1.jpg) o
 The activity can show one or more blood donation locations on a fullscreen mapview. So far the locations are marked by a default GoogleMap marker.
 Clicking on a marker pops up a little info about the location (name, address).
 
-The activity has a FloatingActionButton with a "get directions" icon. If there is only one marker on the map, then clicking the FAB will open "Google Maps navigate to" activity with the marker's location as destination. If there are more markers, then first the user have to select a marker by clicking it. Clicking the FAB will open "Google Maps navigate to" activity, with the selected marker's address as destination.
+The activity has a FloatingActionButton with a "get directions" icon. If there is only one marker on the map, then clicking the FAB will open "Google Maps navigate to" activity with the marker's location as destination. If there are more markers, then first the user has to select a marker by clicking it. Clicking the FAB will open "Google Maps navigate to" activity, with the selected marker's address as destination.
 
 The activity has a static method to create its starter intent. Parameters are a Context, and a DonationPoint POJO, that can be null. Providing the DonationPoint, the activity will set itself up with one marker, with the data from the provided DonationPoint. Providing null as DonationPoint, the activity will set itself up, and get all the donation points from a repository (TODO).
