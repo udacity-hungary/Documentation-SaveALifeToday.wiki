@@ -1,6 +1,6 @@
 We selected which idea to implement, so as promised I'm moving that description here and removing the rest of the ideas.
 
-Please don't write new ideas any more. We'll decide if we want to translate stuff.
+Please don't write new ideas any more! We'll decide if we want to translate stuff.
 
 Note: the removed pages are not _completely_ lost, I created an [archive branch](https://github.com/udacity-hungary/Dummy-Repository/tree/archive) and copied over the text [here](https://github.com/udacity-hungary/Dummy-Repository/blob/archive/archive/app_ideas.md).
 
@@ -21,8 +21,8 @@ Az appba regisztrált önkéntes véradókat a felmerülő igény helyszíne ala
 ### Kockázatok
 * Az app alapfeltétele, hogy az OVSZ-szel együtt tudjunk működni. Kapcsolat van, ha ezt az appot választjuk, megkeressük az illetékeseket az OVSZ-nél. Ezzel sajnos némi időt veszítünk.
 
-### UPDATE
-* Felvettük a kapcsolatot az OVSZ-szel és tetszik nekik az ötlet. Van is valami alap adatbázisuk, amiből dolgoznak. Lesz egy találkozó velük.
+### UPDATE (09.01.2018)
+* We had a meeting with the National Blood Service. They are open for the cooperation and provide us the needed date from their database. Our concept is accepted form their side (09.01.2018)
 
 ## Resources
 
