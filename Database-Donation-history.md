@@ -9,7 +9,3 @@ Columns:
 * ? successful - integer: was the donation successful (if we need it)
 * ? restriction_period - int: if the donation wasn't succesful, the length of the temporary exclusion (if we need it)
 
-(* name - text: the name of the blood donation center
-* address - text: the address of the blood donation center
-* ? latitude - real: the latitude of the blood donation center (if we need it)
-* ? longitude - real: the longitude of the blood donation center (if we need it))
