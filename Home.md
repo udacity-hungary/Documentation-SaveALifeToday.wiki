@@ -19,6 +19,7 @@ Please use English on these wiki pages, reason: Wiki is public and belongs to th
 
 * [Branching strategy](Branching-strategy)
 * [Coding style guide](Style-guide)
+* Every text should be **english** in the strings.xml. Later we will translate it to hungarian.
 
 # How-to
 
