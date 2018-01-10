@@ -1,22 +1,26 @@
 Responsible: @Dani (vokod on Github). 
 Feel free to tear it to pieces 😃  
 
-18.01.10.
+**18.01.10.**
+
 Refactored according to Tibi's code review
 Notable changes:
-• MapActivity
-    • FAB animates in and out in sync with the selection state of a marker on map
-    • In both singlepoint and multiplepoint mode the donation point(s) are in a list
-    • Selected donation point is accessed via a list index
-    • Activity maintains selection state on config. changes
-    • MapView maintains position and zoom state on config. changes
-    • Method names are less confusing :)
-• DonationPoint
-    • created parameterized constructor, refactored class to be immutable
-• DummyRepository
-    • added method to provide single DonationPoint
 
-18.01.09.
+* MapActivity
+   - FAB animates in and out in sync with the selection state of a marker on map
+   - In both singlepoint and multiplepoint mode the donation point(s) are in a list
+   - Selected donation point is accessed via a list index
+   - Activity maintains selection state on config. changes
+   - MapView maintains position and zoom state on config. changes
+   - Method names are less confusing :)
+* DonationPoint
+   - created parameterized constructor, refactored class to be immutable
+* DummyRepository
+   - added method to provide single DonationPoint
+
+
+**18.01.09.**
+
 I implemented the initial version according to @moncsi's design (blood_v1.jpg) on 08th of January.
 
 The activity can show one or more blood donation locations on a fullscreen mapview. So far the locations are marked by a default GoogleMap marker.
