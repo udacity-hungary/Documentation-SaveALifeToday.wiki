@@ -8,4 +8,4 @@ Content:
 * short list of nearby locations. If the user clicks on one of them, it navigates her/him to the [MapActivity](Activity-Map)
 
 Classes:
-* A RecyclerView.Adapter with a list of DonationPoint objects. It can be used elsewhere in the program after some modifications
+* A `RecyclerView.Adapter` with a list of `DonationPoint` objects. It can be used elsewhere in the program after some modifications
