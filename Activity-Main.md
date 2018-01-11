@@ -1,4 +1,4 @@
-I, [Arcfej](member-arcfej) take on this activity.
+Responsible: [Arcfej](member-arcfej)
 
 Main entry point of the App. If this is the first start, calls the OnboardActivity immediately.
 
