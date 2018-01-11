@@ -53,6 +53,8 @@ Legal stuff, link to OVSZ, Credits, etc.
 * List of all locations
 * List of locations, where specific blood types are missing (rejected by OVSZ not to distract donors giving blood when there is no shortage)
 
+### [LocationDates](Database-Donation-locationdates)
+
 ### [Donation history](Database-Donation-history)
 
 # Services
